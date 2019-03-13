@@ -1,4 +1,4 @@
-## SunFounder PiCar
+## SunFounder PiCar Wiki
 SunFounder PiCar
 
 Quick Links:
@@ -10,8 +10,9 @@ Quick Links:
  * [Contact us](#contact_us)
 
 <a id="about_this_{thing}"></a>
-### About PiCar:
-This is a basic control module for [PiCar V](https://github.com/sunfounder/SunFounder_Smart_Video_Car_Kit_V2.0_for_Raspberry_Pi) and [PiCar S](https://github.com/sunfounder/SunFounder_Smart_Sensor_Car_Kitfor_Raspberry_Pi)
+### About PiCar SunFounder PiCar Wiki:
+
+Put forward your valuable comments, let's modify the editing code together
 
 <a id="update"></a>
 ### Update:
@@ -22,7 +23,7 @@ This is a basic control module for [PiCar V](https://github.com/sunfounder/SunFo
 
 ----------------------------------------------
 <a id="about_sunfounder"></a>
-### About SunFounder
+### About SunFounder 
 SunFounder is a technology company focused on Raspberry Pi and Arduino open source community development. Committed to the promotion of open source culture, we strives to bring the fun of electronics making to people all around the world and enable everyone to be a maker. Our products include learning kits, development boards, robots, sensor modules and development tools. In addition to high quality products, SunFounder also offers video tutorials to help you make your own project. If you have interest in open source or making something cool, welcome to join us!
 
 ----------------------------------------------
