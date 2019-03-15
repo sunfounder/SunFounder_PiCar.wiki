@@ -4,7 +4,6 @@ SunFounder PiCar
 Quick Links:
 
  * [About PiCar](#about_this_repo)
- * [Update](#update)
  * [About SunFounder](#about_sunfounder)
  * [License](#license)
  * [Contact us](#contact_us)
@@ -14,12 +13,6 @@ Quick Links:
 
 Put forward your valuable comments, let's modify the editing code together
 
-<a id="update"></a>
-### Update:
-2016-11-16:
- - Change name to PiCar
-2016-11-04:
- - New Release
 
 ----------------------------------------------
 <a id="about_sunfounder"></a>
